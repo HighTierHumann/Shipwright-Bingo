@@ -96,9 +96,9 @@ void BuildSheikMessage(uint16_t* textId, bool* loadFromMessageTable) {
                                     "Wenn Du bereit bist, so schreite&voran.^Viel Glück.",
                                     "Si tu es prêt, tu peux y aller.^Bonne chance.");
             }
+            HintTracker::RevealHint(RH_SHEIK_HINT);
             break;
     }
-    HintTracker::RevealHint(RH_SHEIK_HINT);
     msg.AutoFormat();
     msg.LoadIntoFont();
     *loadFromMessageTable = false;
